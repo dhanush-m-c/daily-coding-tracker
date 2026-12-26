@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 54" fill="none">
+  <defs>
+    <linearGradient id="hdrAccent" x1="0" y1="0" x2="880" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#22D3EE" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#60A5FA" stop-opacity="0.85"/>
+      <stop offset="78%" stop-color="#A78BFA" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .head { font-family: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+    .sub { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+  </style>
+  <rect x="0.5" y="0.5" width="879" height="53" rx="10" fill="#0D1117" stroke="#1E293B" stroke-width="1.2"/>
+  <line x1="120" y1="53" x2="760" y2="53" stroke="url(#hdrAccent)" stroke-width="1.5"/>
+  <text x="440" y="34" text-anchor="middle" class="head" font-size="20" font-weight="600" letter-spacing="0.6" fill="#F8FAFC">Let's Connect</text>
+</svg>
