@@ -1,13 +1,21 @@
 {
   "username": "dhanush-m-c",
+<<<<<<< HEAD
   "lastSyncedUtc": "2026-12-26 11:56 UTC",
+=======
+  "lastSyncedUtc": "2026-12-26 12:23 UTC",
+>>>>>>> 041389a98866104e3856fbefbbf507c47014ad9b
   "totalRepos": 9,
   "originalRepos": 6,
   "forkedRepos": 3,
   "followers": 1,
   "following": 1,
   "totalStars": 0,
+<<<<<<< HEAD
   "totalContributions": 31,
+=======
+  "totalContributions": 32,
+>>>>>>> 041389a98866104e3856fbefbbf507c47014ad9b
   "activeDaysCount": 11,
   "languages": [
     {
@@ -43,7 +51,11 @@
   ],
   "streak": {
     "verified": true,
+<<<<<<< HEAD
     "total": 31,
+=======
+    "total": 32,
+>>>>>>> 041389a98866104e3856fbefbbf507c47014ad9b
     "current": 1,
     "longest": 2,
     "totalRange": "Jan 1, 2026 – Present",
